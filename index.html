@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Thambi ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #ff6b6b,
+        #ffb86c,
+        #ffe66d,
+        #6bcb77,
+        #4d96ff,
+        #845ec2,
+        #ff6f91
+    );
+
+    background-size: 400% 400%;
+    animation: rainbow 10s ease infinite;
+}
+
+@keyframes rainbow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* PAGE */
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 40px 20px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.page.active {
+    display: flex;
+}
+
+/* BOX */
+.box {
+    width: min(90%, 650px);
+    padding: 35px 25px;
+    background: rgba(255,255,255,0.20);
+    border-radius: 30px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+
+h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 25px;
+}
+
+h3 {
+    font-size: 21px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.special {
+    color: #fff176;
+}
+
+.memory-title {
+    color: #e1bee7;
+}
+
+button {
+    margin-top: 20px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #d63384;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.line {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+.back {
+    background: rgba(255,255,255,0.3);
+    color: white;
+}
+
+.heart {
+    font-size: 45px;
+    animation: beat 1.3s infinite;
+}
+
+@keyframes beat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+.memory-section {
+    margin: 30px 0;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.12);
+}
+
+@media(max-width:600px) {
+
+    h1 {
+        font-size: 29px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .box {
+        padding: 25px 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+
+<section class="page active" id="page1">
+
+    <div class="box">
+
+        <div class="heart">💗</div>
+
+        <h1>👀 Hey paithiyam.....</h1>
+
+        <h2>I have something to tell you 💌</h2>
+
+        <h2>🌸 💗 🎀 💗 🌸</h2>
+
+        <p>
+            A little surprise waiting for you
+            my thammudu sir... 🎁
+        </p>
+
+        <button onclick="nextPage(2)">
+            💗 CLICK ME
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PAGE 2 ================= -->
+
+<section class="page" id="page2">
+
+    <div class="box">
+
+        <h1>🎀 my loosu thambi ku 🎀</h1>
+
+        <div class="heart">🪢</div>
+
+        <h1>༻❁✿❀༺</h1>
+
+        <h2>
+            ❤️ Happy Raksha Bandhan loosu thambii.... ❤️
+        </h2>
+
+        <p class="line">
+            ━━━━━━━━━━━━━━━━━━━━
+        </p>
+
+        <h3>
+            This thread is small...
+        </h3>
+
+        <h2 class="special">
+            But our bond is FOREVER! ❤️
+        </h2>
+
+        <p>
+            No matter how much we fight 😂<br>
+            you will always be my special Thambi.
+        </p>
+
+        <p class="line">
+            ━━━━━━━━━━━━━━━━━━━━
+        </p>
+
+        <button onclick="nextPage(3)">
+            📸 See Our Memories
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PAGE 3 ================= -->
+
+<section class="page" id="page3">
+
+    <div class="box">
+
+        <h1>📸 OUR LITTLE MEMORIES 📸</h1>
+
+        <div class="memory-section">
+
+            <h2 class="memory-title">
+                😂 Our Fights
+            </h2>
+
+            <p>
+                Daily-yum namma rendu perum sanda pottutu iruppom 😂<br>
+                Sometimes semma fight... Sometimes semma torture! 🤣
+            </p>
+
+            <p>
+                Aana evlo sanda pottalum,<br>
+                <strong>pesama mattum irukka maatom. ❤️</strong>
+            </p>
+
+            <p>
+                Namma bond konjam different-u... 😌<br>
+                <strong>Tom & Jerry madhiri! 🐱🐭❤️</strong>
+            </p>
+
+            <p>
+                Sanda poduvom...<br>
+                Fight pannuvom...<br>
+                But at the end, namma bond always strong! 🫂💖
+            </p>
+
+        </div>
+
+
+        <div class="memory-section">
+
+            <h2 class="memory-title">
+                🤣 Our Crazy Moments
+            </h2>
+
+            <p>
+                Daily-yum namma pesitu irukkurathula,<br>
+                evlo crazy moments namma share pannirukkom! 😂❤️
+            </p>
+
+            <p>
+                Oru chinna matter-ah start pannuvom...<br>
+                Aana konjam nerathula adhuve semma comedy-ah maaridum! 🤣
+            </p>
+
+           
+            <p>
+                Namma rendu perum serndha,<br>
+                normal moment kooda crazy memory aagidum! 🥹💖
+            </p>
+
+            <strong>
+                That's what makes our bond so special! 🫂✨
+            </strong>
+
+        </div>
+
+
+        <div class="memory-section">
+
+            <h2 class="memory-title">
+                🥰 Our Happy Moments
+            </h2>
+
+            <p>
+                Namma daily pesura chinna chinna moments kooda ennaku 
+                special-ah tha irukku.
+            </p>
+
+            <p>
+                Epayum ennaku oru thambi enga irukanu
+                oru feel irukum ❤️
+            </p>
+
+           
+            <p>
+                Life evlo change aanaalum, <br>
+                namma bond mattum change aaga irukanum. 🫂❤️
+            </p>
+
+            <p>
+                Unmaikum solluren da... en life next part-la kooda,<br>
+                <strong>you will always have a place. ❤️</strong>
+            </p>
+
+            <p>
+                🫂✨
+            </p>
+
+            <strong>
+                Maybe these are just small moments for you,<br>
+                but for me, they are really special memories. ❤️
+            </strong>
+
+        </div>
+
+
+        <div class="memory-section">
+
+            <h2 class="memory-title">
+                🫂 Our Bond
+            </h2>
+
+            <p>
+                Namma bond-ah oru single word-la explain panna mudiyadhu... ❤️
+            </p>
+
+            <p>
+                Daily sanda poduvom 😂<br>
+                Daily pesuvom 🤣<br>
+                kalaaichitu iruppom 😜
+            </p>
+
+            <p>
+                Evlo periya sanda vandhaalum,<br>
+                <strong>pesama mattum irukka maatom.</strong> 🥹💗
+            </p>
+
+            <p>
+                Sanda poduvom, kovapaduvom,<br>
+                aana konjam nerathula marubadiyum pesiduvom. 😂🫂
+            </p>
+
+            <p>
+                That's our bond...<br>
+                <strong>
+                    Konjam crazy, konjam irritating,<br>
+                    but always special. ❤️
+                </strong>
+            </p>
+
+        </div>
+
+        <button onclick="nextPage(4)">
+            🎁 ONE LAST SURPRISE
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PAGE 4 ================= -->
+
+<section class="page" id="page4">
+
+    <div class="box">
+
+        <h1>🎁 One Last Thing... 🎁</h1>
+
+        <h2>
+            ❤️ namma bond ah paththi... ❤️
+        </h2>
+
+        <p class="line">
+            ━━━━━━━━━━━━━━━━━━━━
+        </p>
+
+        <p>
+            Namma blood relation illa...<br>
+            Aana namma bond-ku blood relation la thevaiye illa ok. 🥹❤️
+        </p>
+
+        <p>
+            College mudinjathukku apram kooda,<br>
+            namma ippo irukkura maariye pesanum,<br>
+            sanda podanum, kalaaikanum,<br>
+            and most importantly... namma bond continue aaganum. 🫂
+        </p>
+
+        <p>
+            En life-la unakku oru special place mattum illa...<br>
+            <strong>unakku thani urimaiye irukku. ❤️</strong>
+        </p>
+
+        <p>
+            En life-la enna nadandhaalum,<br>
+            happy moments-a irundhaalum,<br>
+            bad days-a irundhaalum,<br>
+            nee eppovume enakku important-ah iruppa. 🥹💗
+        </p>
+
+        <p>
+            College oru naal mudinjidum... 🎓<br>
+            Aana namma bond mudiyakkoodadhu. ❤️
+        </p>
+
+        <h2 class="special">
+            Distance vandhaalum,<br>
+            Time maarinaalum,<br>
+            Namma bond mattum maara koodadhu. 🫂❤️
+        </h2>
+
+        <p>
+            <strong>
+                You may not be my brother by blood,<br>
+                but you will always be my brother by heart. ❤️
+            </strong>
+        </p>
+
+        <p class="line">
+            ━━━━━━━━━━━━━━━━━━━━
+        </p>
+
+        <button onclick="nextPage(1)">
+            🔄 Start Again
+        </button>
+
+    </div>
+
+</section>
+
+
+<script>
+
+function nextPage(pageNumber) {
+
+    // Hide all pages
+    document.querySelectorAll(".page").forEach(function(page) {
+        page.classList.remove("active");
+    });
+
+    // Show selected page
+    document.getElementById("page" + pageNumber)
+        .classList.add("active");
+
+    // Scroll to top
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+</script>
+
+</body>
+</html>
